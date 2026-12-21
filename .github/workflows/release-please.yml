@@ -33,7 +33,7 @@ jobs:
       # O `gh pr merge` abaixo precisa do repositório clonado (detecta o `.git`
       # para saber em qual repo operar). Sem o checkout, falha com
       # `fatal: not a git repository`.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
